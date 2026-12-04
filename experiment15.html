@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive News Portal — Units &amp; Media Queries (Lab 29-30)</title>
+  <style>
+    * { box-sizing: border-box; }
+
+   
+    html { font-size: 16px; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      color: #1e293b;
+      background-color: #f1f5f9;
+      margin: 0;
+      padding: 0;
+    }
+
+   
+    header {
+      background: #0f766e;
+      color: #ffffff;
+      padding: 1.5vh 2vw;
+      border-bottom: 4px solid #0d9488;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: 0.5px;
+    }
+
+    .tagline {
+      margin: 0.2rem 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.82rem;
+      color: #ccfbf1;
+    }
+
+    .device-badge {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #dc2626;
+      color: #fff;
+      padding: 0.35em 0.8em;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+   
+    .device-badge::after { content: "DESKTOP VIEW (> 992px)"; }
+
+    main {
+      width: 96vw;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.2vh 0;
+    }
+
+    section {
+      background: #ffffff;
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.75rem;
+      border: 1px solid #cbd5e1;
+      border-top: 3px solid #0f766e;
+      border-radius: 6px;
+    }
+
+    h2 {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #0f766e;
+      border-bottom: 2px solid #0f766e;
+      padding-bottom: 3px;
+      margin: 0 0 0.6rem;
+      font-size: 1.05rem;
+    }
+
+    h3 { margin: 0 0 0.35rem; font-size: 1.05rem; color: #0f172a; }
+
+    code {
+      font-family: "Courier New", monospace;
+      background: #e2e8f0;
+      color: #0f172a;
+      padding: 1px 4px;
+      border-radius: 3px;
+      font-size: 0.85em;
+      font-weight: bold;
+    }
+
+    
+    .news-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 0.75rem;
+      align-items: stretch;
+    }
+
+    .story-card {
+      background: #f8fafc;
+      border: 1px solid #dce2ea;
+      border-radius: 5px;
+      padding: 0.7rem 0.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .lead-story {
+      background: #f0fdf4;
+      border-left: 4px solid #0f766e;
+    }
+
+    .category {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.72rem;
+      font-weight: bold;
+      color: #0f766e;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+
+    .story-card p { margin: 0.25rem 0; font-size: 0.88rem; }
+
+    .meta {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.75rem;
+      color: #475569;
+      margin-top: 0.4rem;
+      padding-top: 0.3rem;
+      border-top: 1px solid #cbd5e1;
+    }
+
+    /* Relative & Viewport Units Demo Grid */
+    .units-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.65rem;
+    }
+
+    .unit-card {
+      background: #f8fafc;
+      border: 1px solid #dce2ea;
+      border-radius: 4px;
+      padding: 0.6rem 0.75rem;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.84rem;
+    }
+
+    /* Breakpoint Reference Table */
+    .bp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.65rem;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.84rem;
+    }
+
+    .bp-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #2563eb;
+      padding: 0.55rem 0.75rem;
+      border-radius: 4px;
+    }
+
+    footer {
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+      padding: 0.45rem;
+      color: #475569;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 992px) {
+      html { font-size: 15px; }
+      .device-badge { background: #d97706; }
+      .device-badge::after { content: "TABLET VIEW (<= 992px)"; }
+
+      .news-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .lead-story {
+        grid-column: span 2;
+      }
+      .units-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    
+    @media (max-width: 600px) {
+      html { font-size: 14px; }
+      .device-badge { background: #16a34a; }
+      .device-badge::after { content: "MOBILE VIEW (<= 600px)"; }
+
+      main { width: 94vw; }
+
+      .news-grid, .units-grid, .bp-grid {
+        grid-template-columns: 1fr;
+      }
+      .lead-story {
+        grid-column: auto;
+      }
+    }
+
+    
+    @page { size: A4 landscape; margin: 6mm; }
+
+    @media print {
+      * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      html, body {
+        font-size: 14px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        height: 100%;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 98vh;
+      }
+      main {
+        flex: 1;
+        width: 100%;
+        max-width: 100%;
+        padding: 6px 2px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      section {
+        flex: 1;
+        margin-bottom: 0 !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .news-grid { flex: 1; grid-template-columns: 2fr 1fr 1fr !important; }
+      .lead-story { grid-column: auto !important; }
+      .units-grid { grid-template-columns: repeat(4, 1fr) !important; }
+      .bp-grid { grid-template-columns: repeat(3, 1fr) !important; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>The Daily Chronicle — Responsive News Portal</h1>
+      <p class="tagline">Viewport Units, Relative Units, Breakpoints &amp; Media Queries | Maulik | Roll No: 2610990409 | G-16</p>
+    </div>
+    <div class="device-badge"></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Top Headlines (Adapts from 3-Column Desktop &rarr; 2-Column Tablet &rarr; 1-Column Mobile)</h2>
+      <div class="news-grid">
+        <article class="story-card lead-story">
+          <div>
+            <div class="category">Lead Story • Web Engineering</div>
+            <h3>Modern Responsive Architecture Prioritizes Viewport Flexibility</h3>
+            <p>Digital news platforms combine CSS Grid systems, scalable typography (<code>rem</code>/<code>em</code>), and responsive breakpoints to deliver seamless readability from smartphones to widescreen displays.</p>
+          </div>
+          <div class="meta">Updated 15 mins ago • Configured with <code>grid-template-columns: 2fr 1fr 1fr</code></div>
+        </article>
+
+        <article class="story-card">
+          <div>
+            <div class="category">Technology &amp; Systems</div>
+            <h3>Local AI Runtime Accelerates Browser Execution</h3>
+            <p>On-device neural engines process complex models directly within web browsers, reducing server dependency and latency.</p>
+          </div>
+          <div class="meta">30 mins ago • <code>padding: 0.7rem</code></div>
+        </article>
+
+        <article class="story-card">
+          <div>
+            <div class="category">Campus Bulletin</div>
+            <h3>Inter-Department Technical Showcase Announced</h3>
+            <p>First-year engineering students prepare interactive front-end designs ahead of upcoming semester evaluations.</p>
+          </div>
+          <div class="meta">1 hour ago • <code>font-size: 0.88rem</code></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Viewport &amp; Relative Units Used in This Portal</h2>
+      <div class="units-grid">
+        <div class="unit-card"><strong><code>vw</code> (Viewport Width):</strong> <code>main { width: 96vw; }</code> dynamically adjusts layout width to match 96% of the screen.</div>
+        <div class="unit-card"><strong><code>vh</code> (Viewport Height):</strong> <code>header { padding: 1.5vh 2vw; }</code> scales vertical banner padding with screen height.</div>
+        <div class="unit-card"><strong><code>rem</code> (Root EM):</strong> Controls root text sizing in <code>html { font-size }</code> to scale layout elements across breakpoints.</div>
+        <div class="unit-card"><strong><code>em</code> &amp; <code>%</code>:</strong> Badge spacing (<code>0.35em 0.8em</code>) scales relative to its parent text size.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Responsive Media Query Breakpoints (Resize Browser to Test Live)</h2>
+      <div class="bp-grid">
+        <div class="bp-box">
+          <strong>Desktop (Default &gt; 992px):</strong><br>
+          <code>html { font-size: 16px; }</code> — 3-column news layout, 4-column units grid, red indicator badge.
+        </div>
+        <div class="bp-box" style="border-left-color: #d97706;">
+          <strong>Tablet (<code>@media (max-width: 992px)</code>):</strong><br>
+          <code>html {

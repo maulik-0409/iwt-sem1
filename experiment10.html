@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Help Desk | Chitkara University</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center"><u>STUDENT HELP DESK</u></h1>
+        <p align="center"><b>Chitkara University, Punjab</b></p>
+    </header>
+
+    <nav>
+        <p align="center">
+            <a href="#notices" accesskey="n" title="Press Alt + N for Notices">Notices (N)</a> |
+            <a href="#help" accesskey="h" title="Press Alt + H for Help Form">Help Request (H)</a> |
+            <a href="#photo" accesskey="p" title="Press Alt + P for Campus Photo">Campus Photo (P)</a> |
+            <a href="#timings" accesskey="t" title="Press Alt + T for Timings">Timings (T)</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <table width="100%" cellpadding="6" cellspacing="0" border="0">
+            <tr>
+                <td width="55%" valign="top">
+                    <section id="notices">
+                        <h2><u>Notice Board</u></h2>
+                        <ul>
+                            <li>Fee payment last date for first semester is 30 October.<br><br></li>
+                            <li>University ID card correction requests are open till Friday.<br><br></li>
+                            <li>Central Library will remain closed on upcoming Sunday.<br><br></li>
+                            <li>Hostel allotment forms are available at the admin counter.<br><br></li>
+                            <li>Submit your web technology assignment before end of this week.</li>
+                        </ul>
+                    </section>
+                </td>
+
+                <td width="45%" valign="top" align="center">
+                    <section id="photo">
+                        <h2><u>Campus View</u></h2>
+                        <figure>
+                            <img src="chitkara.png"
+                                 alt="Main entrance gate and green lawn of Chitkara University campus"
+                                 width="320" height="230" border="1">
+                            <figcaption><i>Main entrance of Chitkara University campus</i></figcaption>
+                        </figure>
+                    </section>
+                </td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <section id="help">
+            <h2><u>Help Request Form</u></h2>
+            <form action="#" method="post">
+                <table width="100%" cellpadding="6" cellspacing="0" border="0">
+                    <tr>
+                        <td width="18%"><label for="name">Your Name *:</label></td>
+                        <td width="32%"><input type="text" id="name" name="name" size="25" placeholder="Enter full name" required></td>
+
+                        <td width="18%"><label for="roll">Roll No. *:</label></td>
+                        <td width="32%"><input type="text" id="roll" name="roll" size="25" placeholder="Enter roll number" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="dept">Department *:</label></td>
+                        <td>
+                            <select id="dept" name="dept" required>
+                                <option value="">-- Select Department --</option>
+                                <option value="cse">CSE</option>
+                                <option value="ece">ECE</option>
+                                <option value="me">Mechanical</option>
+                            </select>
+                        </td>
+
+                        <td>Urgency Level:</td>
+                        <td>
+                            <input type="radio" id="low" name="urgency" value="low" checked>
+                            <label for="low">Low</label> &nbsp;&nbsp;
+                            <input type="radio" id="high" name="urgency" value="high">
+                            <label for="high">High</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td valign="top"><label for="issue">Describe Problem *:</label></td>
+                        <td colspan="3">
+                            <textarea id="issue" name="issue" rows="3" cols="65" placeholder="Detail your query here..." required></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td colspan="3">
+                            <br>
+                            <button type="submit">Send Help Request</button>
+                            &nbsp;&nbsp;
+                            <button type="reset">Clear Form</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="timings">
+            <h2><u>Help Desk Timings</u></h2>
+            <table border="1" width="100%" cellpadding="6" cellspacing="0">
+                <tr bgcolor="#f0f0f0">
+                    <th width="33%">Working Days</th>
+                    <th width="33%">Operational Timings</th>
+                    <th width="34%">Location Counter</th>
+                </tr>
+                <tr>
+                    <td align="center">Monday - Friday</td>
+                    <td align="center">9:00 AM - 4:00 PM</td>
+                    <td align="center">Admin Block, Counter 1</td>
+                </tr>
+                <tr>
+                    <td align="center">Saturday</td>
+                    <td align="center">9:00 AM - 1:00 PM</td>
+                    <td align="center">Admin Block, Counter 2</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer align="center">
+        <p>© 2026 Student Help Desk, Chitkara University | <a href="#">Back to Top ↑</a></p>
+    </footer>
+
+</body>
+</html>
