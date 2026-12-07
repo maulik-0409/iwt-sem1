@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1 align="center"><u>Student Registration Portal</u></h1>
+    <p align="center"><b>Chitkara University, Punjab</b></p>
+    <hr>
+<img src="instruction.png" alt="Instructions" width="140" height="120" align="right" border="2">
+    <h2><u>Important Instructions for Students:</u></h2>
+
+    <ul>
+        <li>Fill in all mandatory fields correctly as per your Matriculation certificate.</li>
+        <li>Ensure your University Email ID and Active Phone Number are correctly provided.</li>
+        <li>Incomplete applications will be rejected automatically during verification.</li>
+    </ul>
+    <hr>
+
+    <h2><u>Registration Form Details:</u></h2>
+
+    <form action="#" method="post">
+        <table width="100%" cellpadding="14">
+
+            <tr>
+                <td width="18%"><label for="name">Full Name:</label></td>
+                <td width="32%"><input type="text" id="name" name="name" size="35"></td>
+                <td width="18%"><label for="father">Father's Name:</label></td>
+                <td width="32%"><input type="text" id="father" name="father" size="35"></td>
+            </tr>
+            <tr>
+                <td><label for="mother">Mother's Name:</label></td>
+                <td><input type="text" id="mother" name="mother" size="35"></td>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td><input type="date" id="dob" name="dob"></td>
+            </tr>
+            <tr>
+                <td><label for="roll">Roll No.:</label></td>
+                <td><input type="text" id="roll" name="roll" size="35"></td>
+                <td><label for="email">Email ID:</label></td>
+                <td><input type="email" id="email" name="email" size="35"></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone No.:</label></td>
+                <td><input type="tel" id="phone" name="phone" size="35"></td>
+                <td><label for="pass">Portal Password:</label></td>
+                <td><input type="password" id="pass" name="pass" size="35"></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male"> <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other"> <label for="other">Other</label>
+                </td>
+                <td>Residence:</td>
+                <td>
+                    <input type="radio" id="hostel" name="residence" value="hostel"> <label for="hostel">Hostel</label>
+                    <input type="radio" id="day" name="residence" value="day"> <label for="day">Day Scholar</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Transport:</td>
+                <td>
+                    <input type="radio" id="bus" name="transport" value="bus"> <label for="bus">College Bus</label>
+                    <input type="radio" id="own" name="transport" value="own"> <label for="own">Own Vehicle</label>
+                </td>
+                <td>Languages Known:</td>
+                <td>
+                    <input type="checkbox" id="eng" name="language" value="english"> <label for="eng">English</label>
+                    <input type="checkbox" id="hin" name="language" value="hindi"> <label for="hin">Hindi</label>
+                    <input type="checkbox" id="pun" name="language" value="punjabi"> <label for="pun">Punjabi</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="branch">Branch:</label></td>
+                <td>
+                    <select id="branch" name="branch">
+                        <option value="">-- Select Branch --</option>
+                        <option value="cse">B.E. CSE</option>
+                        <option value="ece">B.E. ECE</option>
+                        <option value="me">B.E. Mechanical</option>
+                        <option value="ce">B.E. Civil</option>
+                    </select>
+                </td>
+                <td><label for="sem">Semester:</label></td>
+                <td>
+                    <select id="sem" name="sem">
+                        <option value="1">1st Semester</option>
+                        <option value="2">2nd Semester</option>
+                        <option value="3">3rd Semester</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="city">City:</label></td>
+                <td><input type="text" id="city" name="city" size="35"></td>
+                <td><label for="state">State:</label></td>
+                <td>
+                    <select id="state" name="state">
+                        <option value="">-- Select State --</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="haryana">Haryana</option>
+                        <option value="himachal">Himachal Pradesh</option>
+                        <option value="delhi">Delhi</option>
+                        <option value="other">Other</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Interests:</td>
+                <td>
+                    <input type="checkbox" id="prog" name="interest" value="programming"> <label for="prog">Programming</label>
+                    <input type="checkbox" id="web" name="interest" value="web"> <label for="web">Web Dev</label>
+                    <input type="checkbox" id="sports" name="interest" value="sports"> <label for="sports">Sports</label>
+                </td>
+                <td><label for="pin">Pincode:</label></td>
+                <td><input type="text" id="pin" name="pin" size="35"></td>
+            </tr>
+            <tr>
+                <td valign="top"><label for="address">Full Address:</label></td>
+                <td><textarea id="address" name="address" rows="5" cols="35"></textarea></td>
+                <td valign="top"><label for="school">Previous School:</label></td>
+                <td valign="top"><input type="text" id="school" name="school" size="35"></td>
+            </tr>
+        </table>
+
+        <hr>
+        <p align="center">
+            <input type="checkbox" id="declare" name="declare">
+            <label for="declare">I hereby declare that all information provided above is true and correct to the best of my knowledge.</label>
+        </p>
+        <p align="center">
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <!-- CONTACT SECTION -->
+    <footer>
+        <h2><u>Contact Us:</u></h2>
+        <table width="100%" border="0" cellpadding="4" cellspacing="0">
+            <tr>
+                <td width="50%" valign="top">
+                    <p>
+                        <b>Admission Help Desk:</b><br>
+                        For any query regarding the registration process, please contact the university help desk.
+                    </p>
+                
+                </td>
+                <td width="50%" valign="top">
+                    <p>
+                        <b>Campus Address:</b><br>
+                        Chitkara University, Chandigarh-Patiala National Highway (NH-64), Rajpura, Punjab - 140401
+                    </p>
+                </td>
+            </tr>
+        </table> 
+
+</body>
+</html>
