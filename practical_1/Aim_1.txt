@@ -1,0 +1,58 @@
+Experiment No. 1.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Components of Client–Server Architecture
+- Client: A device or application that sends requests to the server and displays the result to the user.
+- Server: A central system that processes client requests, manages resources and sends back responses.
+- Network: The communication channel (internet or LAN) that carries data between client and server.
+- Middleware: Software that connects the components and handles services like authentication, messaging and logging.
+- Database: Stores, organizes and manages the application data while keeping it secure and consistent.
+- User Interface (UI): The front-end through which the user interacts with the application and views the results.
+- Application Logic: The business rules and processing that decide how a request is handled.
+
+Importance in System Design
+- Centralized Management: maintenance, monitoring and security become easier because resources are managed from one server.
+- Scalability: the system can grow by adding or upgrading servers without changing the whole system.
+- Resource Optimization: the work is shared: clients handle interaction, while servers handle processing and storage.
+- Reliability and Availability: backups, redundancy and load balancing keep the service running continuously.
+- Enhanced Security: central control, encryption and authentication protect the data.
+
+How Client–Server Architecture Works
+1. The client sends a request: The user clicks a link, types a URL or opens an app, which creates a request for the server.
+2. The request travels over the network: The request, usually an HTTP message, is sent over the internet to the IP address of the server, like a letter posted to an address.
+3. The server receives and processes it: The server listens on a port, runs the required logic and, if needed, takes data from the database.
+4. The server sends back a response: The result can be a web page, search results, a confirmation message or data for an app.
+5. The client displays the response: The browser or app shows the received result on the screen.
+
+Key Technologies Involved
+- HTTP / HTTPS: the most common protocol used by browsers and web servers to communicate.
+- DNS (Domain Name System): converts a domain name such as www.chitkara.edu.in into the IP address of the server.
+- TCP/IP: the basic protocol that delivers data packets reliably between client and server.
+- Ports: servers listen on specific ports (80 for HTTP and 443 for HTTPS) to accept requests.
+
+Types of Client–Server Architectures
+- 1-Tier Architecture (Monolithic Model): UI, business logic, and data storage are in a single layer/machine (e.g., Microsoft Excel, offline personal finance tools). Pros: simple, no network overhead. Cons: not scalable, no separation of concerns.
+- 2-Tier Architecture: Split into client (presentation layer) and server (business logic and data storage). Client talks directly to server. Pros: simple and fast for small users. Cons: poor scalability, server bottlenecks, hard to update client logic.
+- 3-Tier Architecture: Dedicated application layer between client and data server.
+  * Client (Presentation Layer): browser or mobile app.
+  * Application Server (Logic Layer): processes requests, applies business rules, talks to database.
+  * Database Server (Data Layer): stores, retrieves, and manages data.
+  Pros: better scalability, maintainability, lightweight clients, improved security. Cons: more complex, slight latency if unoptimized.
+- N-Tier Architecture: Builds on 3-tier with specialized layers (caching, load balancing, authentication, analytics, API gateways) for high modularity and scalability.
+
+Comparison: 2-Tier vs 3-Tier Architecture
+- Layers: 2 vs 3
+- Structure: Client <-> Server vs Client <-> Application <-> Database
+- Business logic: Usually in client / server vs Separate application layer
+- Database access: Client can access DB directly vs Through the application server
+- Security: Lower vs Higher
+- Scalability: Limited vs Better
+- Maintenance: More difficult for large systems vs Easier
+- Common use: Small applications vs Web and enterprise applications
+
+Observing HTTP Requests and Responses (Developer Tools)
+Steps: Open Google Chrome -> visit a website (e.g., https://www.chitkara.edu.in) -> press F12 -> click Network tab -> reload page (Ctrl + R) -> click first request -> open Headers tab.
+- Request URL: https://www.chitkara.edu.in/
+- Request Method: GET
+- Status Code: 200 OK
+- Content-Type (Response Header): text/html; charset=UTF-8
