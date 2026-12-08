@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #222222;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #1a237e;
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+
+        h2 {
+            color: #283593;
+            font-size: 1.25rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.55;
+            margin: 6px 0;
+        }
+
+        ul {
+            margin: 6px 0 0 20px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .profile-card {
+            background-color: #ffffff;
+            border: 1px solid #d0d7de;
+            border-radius: 8px;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        .info-box {
+            margin-top: 16px;
+            padding: 16px;
+            background-color: #f9fafb;
+            border-left: 4px solid #3949ab;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background-color: #e8eaf6;
+            color: #1a237e;
+            padding: 5px 12px;
+            border-radius: 4px;
+            margin: 4px 6px 0 0;
+            font-size: 0.9rem;
+        }
+
+        .course-item {
+            color: #37474f;
+        }
+
+        .highlight-note {
+            color: #1565c0;
+        }
+
+        #student-name {
+            color: #0d47a1;
+            font-weight: bold;
+        }
+
+        #profile-status {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        #spec-id-override {
+            color: #c62828;
+            font-weight: bold;
+        }
+
+        [data-role="student"] {
+            font-style: italic;
+            color: #455a64;
+        }
+
+        [data-level="core"] {
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            padding: 6px 10px;
+            border: 1px solid #90a4ae;
+            border-radius: 4px;
+        }
+
+        input[type="email"] {
+            padding: 6px 10px;
+            border: 1px solid #5c6bc0;
+            border-radius: 4px;
+        }
+
+        div.info-box > h2 {
+            color: #1a237e;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 4px;
+        }
+
+        .profile-card .skill-list .skill-tag {
+            border: 1px solid #9fa8da;
+        }
+
+        .info-box ul li.course-item {
+            color: #00695c;
+        }
+
+        .info-box .highlight-note {
+            color: #6a1b9a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <h1 id="student-name">Maulik Sinha</h1>
+        <p data-role="student">B.E. Computer Science and Engineering — Semester 1</p>
+        <p>Status: <span id="profile-status">Active</span></p>
+
+        <div class="info-box">
+            <h2>Academic Details</h2>
+            <p>Roll Number: 2610990409</p>
+            <p>Group: G16</p>
+            <p>University: Chitkara University, Punjab</p>
+            <p>Academic Session: 2026–2027</p>
+        </div>
+
+        <div class="info-box">
+            <h2>Enrolled Subjects</h2>
+            <ul>
+                <li class="course-item" data-level="core">Introduction to Web Technologies (26CSE0106)</li>
+                <li class="course-item" data-level="core">Structured Programming Concepts (26CSE0105)</li>
+                <li class="course-item" data-level="core">Fundamentals of Computer Science (26CSE0107)</li>
+                <li class="course-item">Linear Algebra and Calculus (25APS0101)</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h2>Technical Skills</h2>
+            <div class="skill-list">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">C Programming</span>
+                <span class="skill-tag">Linux</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">VS Code</span>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h2>Specificity &amp; Inheritance Demonstration</h2>
+            <p>Inherited body font family and line height apply across paragraphs and lists.</p>
+            <p class="highlight-note">Combined class selector overrides single class selector.</p>
+            <p class="highlight-note" id="spec-id-override">ID selector overrides class and combined selectors.</p>
+            <p>
+                <label for="student-email">Contact Email:</label>
+                <input type="email" id="student-email" placeholder="student@chitkara.edu.in">
+            </p>
+            <p>
+                <label for="note-input">Profile Remarks:</label>
+                <input type="text" id="note-input" placeholder="Enter remarks">
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
