@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        h2 {
+            font-family: "Trebuchet MS", sans-serif;
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            text-decoration: underline;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #374151;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            margin-top: 8px;
+            margin-bottom: 14px;
+            padding-left: 24px;
+        }
+
+        li {
+            line-height: 1.6;
+            margin-bottom: 6px;
+        }
+
+        .badge {
+            font-family: Arial, sans-serif;
+            font-size: 0.875rem;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: rgb(37, 99, 235);
+            padding: 6px 12px;
+            display: inline-block;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="main-title">Web Technologies Overview</h1>
+
+    <div class="section-card">
+        <h2>1. Introduction to Web Styling</h2>
+        <p class="lead-text">Cascading Style Sheets (CSS) separate presentation from webpage content, ensuring consistency, structure, and readability across diverse devices.</p>
+        <span class="badge">HTML5 &amp; CSS3 Foundation</span>
+    </div>
+
+    <div class="section-card">
+        <h2>2. Core Styling Approaches &amp; Selectors</h2>
+        <p>This section demonstrates tag, class, ID, and attribute selectors integrated across external, internal, and inline stylesheets.</p>
+        <ul>
+            <li><b>External CSS:</b> Applied via linked <code>styles.css</code> file for global layout rules and body typography.</li>
+            <li><b>Internal CSS:</b> Defined in <code>&lt;style&gt;</code> block for heading decorations and list formatting.</li>
+            <li><b>Inline CSS:</b> Direct element overrides for specific colors, fonts, and alignments.</li>
+        </ul>
+    </div>
+
+    <div class="section-card">
+        <h2>3. Typography, Units &amp; Text Styling</h2>
+        <p style="color: #065f46; font-style: italic; text-align: left; font-size: 1.05rem;">This line uses inline CSS with hex colors, italic typography, and left alignment.</p>
+        <p style="color: hsl(220, 70%, 40%); font-size: 17px; line-height: 1.8; letter-spacing: 0.5px;">This text demonstrates relative pixel sizing, HSL color modeling, extended line-height, and tracking for enhanced readability.</p>
+        <p style="color: rgba(185, 28, 28, 0.9); text-transform: capitalize; font-weight: 600;">This section verifies font-weight transformation and RGBA color channels.</p>
+    </div>
+
+</body>
+</html>
