@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #d9534f;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            font-size: 1rem;
+            color: #6c757d;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: stretch;
+            align-content: flex-start;
+            gap: 20px;
+            width: 100%;
+            flex: 1;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 280px;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 18px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .card-header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #212529;
+        }
+
+        .badge {
+            background-color: #28a745;
+            color: white;
+            padding: 4px 8px;
+            font-size: 0.75rem;
+            border-radius: 4px;
+        }
+
+        .card-desc {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 16px;
+        }
+
+        .card-footer {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+            border-top: 1px solid #f1f1f1;
+            padding-top: 12px;
+        }
+
+        .price {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #d9534f;
+        }
+
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Campus Food Corner</h1>
+        <p>Delicious Meals &amp; Fast Delivery</p>
+    </header>
+
+    <div class="menu-container">
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Veg Cheese Burger</span>
+                    <span class="badge">Bestseller</span>
+                </div>
+                <p class="card-desc">Crispy veg patty loaded with fresh cheese, lettuce, tomatoes, and secret mayo sauce.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;99</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Paneer Tikka Roll</span>
+                    <span class="badge">Popular</span>
+                </div>
+                <p class="card-desc">Grilled paneer cubes marinated in spices, wrapped in a soft whole wheat roti.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;120</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Margherita Pizza</span>
+                    <span class="badge">Classic</span>
+                </div>
+                <p class="card-desc">Freshly baked thin crust pizza layered with rich tomato sauce and 100% mozzarella.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;199</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Cold Coffee</span>
+                    <span class="badge">Chilled</span>
+                </div>
+                <p class="card-desc">Thick blended espresso coffee topped with chocolate drizzle and vanilla cream.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;80</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">White Sauce Pasta</span>
+                    <span class="badge">Creamy</span>
+                </div>
+                <p class="card-desc">Penne pasta tossed in rich cheesy bechamel sauce with bell peppers, sweet corn, and herbs.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;150</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Peri Peri Fries</span>
+                    <span class="badge">Spicy</span>
+                </div>
+                <p class="card-desc">Golden crispy potato fries dusted with zesty peri peri seasoning served with spicy dip.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;79</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Grilled Club Sandwich</span>
+                    <span class="badge">Filling</span>
+                </div>
+                <p class="card-desc">Triple-layer toasted sandwich filled with spiced potatoes, cucumber, cheese, and mint chutney.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;110</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="card-title">Chocolate Brownie</span>
+                    <span class="badge">Sweet</span>
+                </div>
+                <p class="card-desc">Warm fudgy dark chocolate brownie with rich cocoa flavor and soft center.</p>
+            </div>
+            <div class="card-footer">
+                <span class="price">&#8377;89</span>
+                <button class="btn">Add to Order</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
